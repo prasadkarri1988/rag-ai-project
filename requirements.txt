@@ -1,0 +1,10 @@
+fastapi~=0.139.0
+uvicorn
+requests
+chromadb
+langchain
+langchain-community~=0.4.2
+pypdf~=6.14.2
+sentence-transformers
+python-multipart
+langchain-text-splitters~=1.1.2
